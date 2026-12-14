@@ -4,16 +4,11 @@
 
 ## Sobre mim
 
-Analista de dados com atuação em controladoria e finanças no setor de energia solar. Construo pipelines, bases de dados, relatórios e automações com Python, SQL (BigQuery) e Google Cloud, da ingestão dos dados à entrega de indicadores para a gestão.
+Sou analista de dados com foco em engenharia e análise: construo pipelines, modelo bases em SQL e entrego indicadores e aplicações que ajudam o negócio a decidir.
 
-**Na BRAM, gestora de ativos solares do grupo Brasol:**
+Tenho experiência com dados financeiros no setor de energia solar: integro fontes com **Python** e **SQL** no **BigQuery** e no **Google Cloud**, automatizo rotinas como o faturamento e produzo o relatório semanal de fluxo de caixa de um portfólio de usinas para a gestão.
 
-- 📈 Relatório semanal de fluxo de caixa do portfólio, publicado como aplicação web no Google Cloud Run
-- 🗄️ Bases consolidadas e migração de dados no BigQuery, com SQL, views e pipelines de ingestão
-- ⚙️ Automação do faturamento com Google Apps Script e a API do Monday.com
-- 🤖 Agentes de IA que analisam o fluxo de caixa e conferem dados antes do faturamento
-
-Antes dos dados, passei pelo comercial de um e-commerce e pelo design gráfico, o que me ajuda a entender o problema do negócio e a apresentar a informação com clareza.
+Nos projetos abaixo, faço o ciclo completo: ingestão e ETL, modelagem, testes de qualidade, análise em SQL e entrega em app ou dashboard. Estou aberto a oportunidades como **Analista de Dados**, **Engenheiro de Dados** e **Desenvolvedor**.
 
 ## Projetos em destaque
 
@@ -23,10 +18,6 @@ Antes dos dados, passei pelo comercial de um e-commerce e pelo design gráfico, 
 </p>
 <p align="center">
   <a href="https://github.com/pehstevanato/dashboard-investimentos"><img src="assets/card-investimentos.svg" width="49%" alt="Dashboard de investimentos — Next.js, TypeScript, Supabase, Gemini"></a>
-</p>
-
-<p align="center">
-  <a href="https://pipeline-tarifas-aneel.streamlit.app/"><b>▶ Abrir o app das tarifas de energia</b></a>
 </p>
 
 ## Ferramentas
