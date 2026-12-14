@@ -1,32 +1,32 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Pedro Stevanato — Dados, automação e IA aplicada a negócios" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/pehstevanato"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"></a>
-  &nbsp;&nbsp;
-  <a href="mailto:pehstevanato@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="E-mail"></a>
+  <img src="assets/banner.svg" alt="Pedro Stevanato — Analista de Dados · Automação e IA aplicada a negócios" width="100%">
 </p>
 
 ## Sobre mim
 
-Sou estudante de Sistemas de Informação e trabalho com dados e automação na área financeira da **BRAM**, gestora de ativos de energia solar do grupo Brasol. Antes dos dados, passei pelo comercial de um e-commerce e pelo design gráfico, o que me ajuda a entender o problema do negócio e a apresentar a informação com clareza.
+Analista de dados com atuação em controladoria e finanças no setor de energia solar. Construo pipelines, bases de dados, relatórios e automações com Python, SQL (BigQuery) e Google Cloud, da ingestão dos dados à entrega de indicadores para a gestão.
 
-**No dia a dia:**
+**Na BRAM, gestora de ativos solares do grupo Brasol:**
 
 - 📈 Relatório semanal de fluxo de caixa do portfólio, publicado como aplicação web no Google Cloud Run
 - 🗄️ Bases consolidadas e migração de dados no BigQuery, com SQL, views e pipelines de ingestão
 - ⚙️ Automação do faturamento com Google Apps Script e a API do Monday.com
 - 🤖 Agentes de IA que analisam o fluxo de caixa e conferem dados antes do faturamento
 
+Antes dos dados, passei pelo comercial de um e-commerce e pelo design gráfico, o que me ajuda a entender o problema do negócio e a apresentar a informação com clareza.
+
 ## Projetos em destaque
 
 <p align="center">
-  <a href="https://github.com/pehppo/pipeline-tarifas-aneel"><img src="assets/card-tarifas.svg" width="49%" alt="Pipeline ETL de tarifas de energia — Python, DuckDB, SQL, Streamlit, pytest"></a>
-  <a href="https://github.com/pehppo/analise-sql-ecommerce"><img src="assets/card-ecommerce.svg" width="49%" alt="Análise SQL de KPIs de e-commerce — SQL, CTEs, window functions"></a>
+  <a href="https://github.com/pehstevanato/pipeline-tarifas-aneel"><img src="assets/card-tarifas.svg" width="49%" alt="Pipeline ETL de tarifas de energia — Python, DuckDB, SQL, Streamlit, pytest"></a>
+  <a href="https://github.com/pehstevanato/analise-sql-ecommerce"><img src="assets/card-ecommerce.svg" width="49%" alt="Análise SQL de KPIs de e-commerce — SQL, CTEs, window functions"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/pehppo/dashboard-investimentos"><img src="assets/card-investimentos.svg" width="49%" alt="Dashboard de investimentos — Next.js, TypeScript, Supabase, Gemini"></a>
+  <a href="https://github.com/pehstevanato/dashboard-investimentos"><img src="assets/card-investimentos.svg" width="49%" alt="Dashboard de investimentos — Next.js, TypeScript, Supabase, Gemini"></a>
+</p>
+
+<p align="center">
+  <a href="https://pipeline-tarifas-aneel.streamlit.app/"><b>▶ Abrir o app das tarifas de energia</b></a>
 </p>
 
 ## Ferramentas
